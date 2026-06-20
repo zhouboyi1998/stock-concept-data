@@ -1,0 +1,39 @@
+{
+  "name": "半导体设计IP",
+  "alias": [],
+  "description": "半导体设计IP是指集成电路设计中预先设计、经过重复验证、可重复使用的功能模块，是芯片设计的基础构建块。IP以可复用功能模块的形式交付，形态包括RTL代码（软核）、门级网表（固核）及物理版图（硬核），芯片设计公司通过授权方式获取IP使用权，将其集成进自研芯片设计，从而缩短开发周期、降低流片风险。半导体IP处于产业链最上游，与EDA工具共同构成芯片设计的两大基础支撑。按产品类型划分，半导体IP通常分为处理器IP、接口IP、基础IP、存储IP、物理IP、安全IP、模拟/混合信号IP及无线接口IP等子类，其中CPU IP与有线接口IP是支出占比最高的两大品类。全球半导体IP市场高度集中，Arm、Synopsys、Cadence位居前三，合计占据约七成以上市场份额；Arm在CPU IP领域处于绝对主导地位，Synopsys与Cadence的IP业务与其EDA生态深度绑定。中国半导体IP市场以芯原股份为本土龙头，在处理器IP（图形、神经网络、视频）及接口IP领域具备全栈式布局。",
+  "remarks": [],
+  "stocks": [
+    {
+      "name": "Arm Holdings",
+      "reasons": []
+    },
+    {
+      "name": "Synopsys",
+      "reasons": []
+    },
+    {
+      "name": "Cadence",
+      "reasons": []
+    },
+    {
+      "name": "Rambus",
+      "reasons": []
+    },
+    {
+      "name": "Ceva",
+      "reasons": []
+    },
+    {
+      "name": "芯原股份",
+      "reasons": []
+    },
+    {
+      "name": "国芯科技",
+      "reasons": []
+    }
+  ],
+  "related": [
+    "芯片设计"
+  ]
+}
